@@ -4,9 +4,8 @@ AI Handwriting Generator - Configuration Parameters
 This module contains all configuration parameters for the TRGAN model
 and training pipeline. Modify these values to customize the model behavior.
 
-Author: Your Name
-Date: December 2025
-License: MIT
+Based on Handwriting Transformers (Bhunia et al., ICCV 2021):
+https://github.com/ankanbhunia/Handwriting-Transformers
 """
 
 import torch

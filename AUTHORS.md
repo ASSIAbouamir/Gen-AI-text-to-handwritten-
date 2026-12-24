@@ -1,36 +1,13 @@
-# 👥 Contributors
+# Credits
 
-## Project Lead
+## Original model and code
 
-**Your Name**
-- Role: Lead Developer & Architect
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your-email@example.com
+This repository is based on [Handwriting Transformers](https://github.com/ankanbhunia/Handwriting-Transformers) by Ankan Kumar Bhunia, Salman Khan, Hisham Cholakkal, Rao Muhammad Anwer, Fahad Shahbaz Khan and Mubarak Shah (ICCV 2021). The model, the training code and the pretrained weights are their work. The Git history keeps their commits.
 
-## Core Contributors
+## This version
 
-This project builds upon the work of many talented researchers and developers.
+- **Assia Bouamir** ([@ASSIAbouamir](https://github.com/ASSIAbouamir)): Streamlit application, scripts that test the alphabet, the weights and the output.
 
-### Original Research
+## Paper
 
-- **TRGAN Architecture**: Based on transformer and GAN research
-- **IAM Dataset**: University of Bern
-
-### Development Team
-
-Add your team members here as the project grows!
-
-## How to Contribute
-
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Acknowledgments
-
-Special thanks to:
-- PyTorch team for the deep learning framework
-- Streamlit for the web framework
-- All contributors and users of this project
-
----
-
-**Want to be listed here?** Make a significant contribution and open a PR!
+*Is Handwriting Still Human? A Unified Benchmark of AI and Procedural Handwriting Synthesis* ([docs/paper.pdf](docs/paper.pdf)): Assia Bouamir, Hadiza Assoumana Souley and Mohamed Amine Chadi, Cadi Ayyad University.

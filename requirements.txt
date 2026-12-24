@@ -1,0 +1,14 @@
+# Web application
+torch>=2.0
+torchvision
+streamlit
+numpy
+pandas
+matplotlib
+Pillow
+opencv-python
+six
+gdown
+
+# Training only
+wandb
